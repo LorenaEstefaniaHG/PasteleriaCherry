@@ -1,1 +1,1 @@
-console.log("Pastelería Cherry lista");
+console.log("Cherry Home listo");

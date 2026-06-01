@@ -1,22 +1,28 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pastelería Cherry</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry Home</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-<header class="header">
+<div class="mobile">
+
+<header>
     <div class="menu">☰</div>
-    <h1>Cherry</h1>
+
+    <img src="../../assets/img/logo.png" alt="logo">
+
+    <div class="search">🔍</div>
 </header>
 
 <section class="hero">
     <div class="overlay">
-        <h2>Pasteles únicos para momentos especiales</h2>
-        <button>Explorar</button>
+        <h1>El sabor que convierte momentos en recuerdos</h1>
+        <p>Cada celebración merece un toque especial</p>
+        <button>Ver Catálogo</button>
     </div>
 </section>
 
@@ -24,30 +30,32 @@
     <h2>Productos Destacados</h2>
 
     <div class="cards">
-        <div class="card">
-            <h3>Pastel Rosa</h3>
-            <p>Bs. 120</p>
-        </div>
 
         <div class="card">
-            <h3>Cupcakes Cherry</h3>
+            <img src="../../assets/img/brownie1.jpg">
+            <h3>Brownies</h3>
             <p>Bs. 45</p>
         </div>
 
         <div class="card">
-            <h3>Tarta Especial</h3>
-            <p>Bs. 95</p>
+            <img src="../../assets/img/brownie2.jpg">
+            <h3>Tortas</h3>
+            <p>Bs. 120</p>
         </div>
+
     </div>
 </section>
 
 <nav class="bottom-nav">
     <a href="#">Inicio</a>
     <a href="#">Catálogo</a>
-    <a href="#">Favoritos</a>
-    <a href="#">Perfil</a>
+    <a href="#">Reservas</a>
+    <a href="#">Contacto</a>
 </nav>
 
-<script src="app.js"></script>
+</div>
+
+<script src="./app.js"></script>
+
 </body>
 </html>
