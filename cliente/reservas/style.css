@@ -1,20 +1,90 @@
-body {
-    padding: 20px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.reserva {
-    background: #fff;
-    border-radius: 15px;
-    padding: 15px;
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff7f3;
+    padding:20px;
+    padding-bottom:90px;
 }
 
-img {
-    width: 100%;
+.header{
+    margin-bottom:25px;
 }
 
-button {
-    background: #ff2d75;
-    color: white;
-    padding: 10px;
-    border: none;
+.header h1{
+    color:#4a2c2a;
+    font-size:28px;
+    font-weight:700;
+}
+
+.header p{
+    color:#8d6e63;
+}
+
+.reserva{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    margin-bottom:20px;
+}
+
+.reserva img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.contenido{
+    padding:18px;
+}
+
+.contenido h2{
+    color:#4a2c2a;
+    margin-bottom:5px;
+}
+
+.precio{
+    color:#ff6f61;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.descripcion{
+    color:#777;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    background:#ff6f61;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.bottom-menu{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:15px;
+    box-shadow:0 -3px 10px rgba(0,0,0,.08);
+}
+
+.bottom-menu a{
+    text-decoration:none;
+    font-size:24px;
 }
